@@ -1,0 +1,129 @@
+.testimonials {
+  background: #ffffff;
+  padding: 110px 0;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+}
+
+.testimonials-heading {
+  max-width: 650px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.testimonials-heading h2 {
+  color: #222;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 500;
+  margin: 15px 0 20px;
+}
+
+.testimonials-heading h2 span {
+  display: block;
+  color: #c07a8a;
+}
+
+.testimonials-heading > p:last-child {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.testimonial-card {
+  background: #fff8f9;
+  border: 1px solid #f0e1e4;
+  border-radius: 15px;
+  padding: 35px;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+.stars {
+  color: #c07a8a;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.testimonial-message {
+  color: #555;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.8;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.testimonial-client {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.client-avatar {
+  width: 45px;
+  height: 45px;
+
+  border-radius: 50%;
+
+  background: #e6a5b2;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.testimonial-client h4 {
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.testimonial-client p {
+  color: #888;
+  font-size: 12px;
+  margin: 0;
+}
+@media (max-width: 768px) {
+
+  .testimonials {
+    padding: 70px 0;
+  }
+
+  .testimonials-heading {
+    margin-bottom: 40px;
+  }
+
+  .testimonials-heading h2 {
+    font-size: 38px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+}

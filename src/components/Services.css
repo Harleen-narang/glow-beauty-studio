@@ -1,0 +1,136 @@
+.services {
+  background: #fff8f9;
+  padding: 110px 0;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+}
+
+.services-heading {
+  max-width: 650px;
+  margin-bottom: 60px;
+}
+
+.services-heading h2 {
+  color: #222;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.services-heading h2 span {
+  display: block;
+  color: #c07a8a;
+}
+
+.services-heading > p:last-child {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 35px;
+  min-height: 300px;
+
+  border: 1px solid #f0e1e4;
+  border-radius: 15px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 35px;
+}
+
+.service-number {
+  color: #c07a8a;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.service-price {
+  color: #777;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.service-card h3 {
+  color: #222;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.service-card a {
+  margin-top: auto;
+
+  color: #c07a8a;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.service-card a:hover {
+  color: #a95f70;
+}
+@media (max-width: 768px) {
+
+  .services {
+    padding: 70px 0;
+  }
+
+  .services-heading {
+    margin-bottom: 40px;
+  }
+
+  .services-heading h2 {
+    font-size: 38px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .service-card {
+    min-height: auto;
+  }
+
+}
