@@ -3,7 +3,7 @@ const business = {
 
   tagline: "Beauty, Confidence & Self-Care",
 
-  phone: "+91 99999 99999",
+  phone: "+91 99999 99998",
 
   whatsapp: "919999999999",
 

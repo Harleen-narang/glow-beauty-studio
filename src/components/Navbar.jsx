@@ -46,7 +46,8 @@ function Navbar() {
           className="primary-button"
           onClick={closeMenu}
         >
-          Book Appointment
+          Book Appointment 
+          
         </a>
 
         <button

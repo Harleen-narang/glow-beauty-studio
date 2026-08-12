@@ -16,3 +16,10 @@
 .placeholder-section h2 {
   font-size: 36px;
 }
+@media (max-width: 768px) {
+
+  .placeholder-section {
+    min-height: 300px;
+    padding: 60px 20px;
+  }
+}

@@ -95,7 +95,7 @@ Thank you!
 
               <div>
                 <h4>Opening Hours</h4>
-                <p>Mon - Sun: 10:00 AM - 8:00 PM</p>
+                <p>{business.openingHours}</p>
               </div>
             </div>
 
