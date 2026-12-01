@@ -1,3 +1,4 @@
+
 import "./Services.css";
 
 const services = [
@@ -5,99 +6,118 @@ const services = [
     number: "01",
     title: "Hair Styling",
     description:
-      "Professional cuts, styling and treatments designed to give your hair the perfect look.",
-    price: "From ₹800",
+      "Beautiful cuts, styling and treatments to give your hair the perfect finish.",
+    price: "₹800",
+    image: "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=700",
   },
   {
     number: "02",
     title: "Facial & Skin Care",
     description:
-      "Relaxing facial treatments using quality products to leave your skin fresh and glowing.",
-    price: "From ₹1,000",
+      "Refresh your skin with relaxing facials and personalized skincare treatments.",
+    price: "₹1,000",
+    image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700",
   },
   {
     number: "03",
     title: "Bridal Makeup",
     description:
-      "Beautiful bridal makeup tailored to your style for your most special moments.",
-    price: "From ₹3,000",
+      "Elegant bridal looks designed to make your special moments unforgettable.",
+    price: "₹3,000",
+    image: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700",
   },
   {
     number: "04",
     title: "Manicure & Pedicure",
     description:
-      "Complete hand and foot care with professional grooming and relaxing treatments.",
-    price: "From ₹700",
+      "Give your hands and feet the care, beauty and attention they deserve.",
+    price: "₹700",
+    image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700",
   },
   {
     number: "05",
     title: "Hair Coloring",
     description:
-      "Refresh your look with professional hair coloring and customized color treatments.",
-    price: "From ₹1,500",
+      "Discover your perfect shade with professional and customized coloring.",
+    price: "₹1,500",
+    image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700",
   },
   {
     number: "06",
     title: "Spa & Wellness",
     description:
-      "Take time for yourself with relaxing treatments designed to refresh your body and mind.",
-    price: "From ₹1,200",
+      "Relax, recharge and enjoy treatments created for your complete wellbeing.",
+    price: "₹1,200",
+    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700",
   },
 ];
 
 function Services() {
   return (
     <section id="services" className="services">
-
       <div className="services-container">
 
         <div className="services-heading">
-          <p className="section-subtitle">
+          <div className="heading-label">
+            <span></span>
             OUR SERVICES
-          </p>
+            <span></span>
+          </div>
 
           <h2>
-            Beauty Treatments
-            <span>Made For You.</span>
+            The Art of
+            <span> Beauty & Self Care</span>
           </h2>
 
           <p>
-            From everyday beauty care to special occasions,
-            our services are designed to help you look and
-            feel your best.
+            Discover thoughtfully designed beauty treatments
+            that bring out your natural beauty and help you
+            feel your absolute best.
           </p>
         </div>
 
         <div className="services-grid">
-
           {services.map((service) => (
             <div className="service-card" key={service.number}>
 
-              <div className="service-top">
+              <div className="service-image">
+                <img
+                  src={service.image}
+                  alt={service.title}
+                />
+
                 <span className="service-number">
                   {service.number}
                 </span>
-
-                <span className="service-price">
-                  {service.price}
-                </span>
               </div>
 
-              <h3>{service.title}</h3>
+              <div className="service-content">
 
-              <p>{service.description}</p>
+                <div className="service-title-row">
+                  <h3>{service.title}</h3>
+                  <span className="service-price">
+                    From {service.price}
+                  </span>
+                </div>
 
-              <a href="#contact">
-                Book This Service →
-              </a>
+                <p>{service.description}</p>
 
+                <a href="#contact" className="service-link">
+                  Explore Service
+                  <span>↗</span>
+                </a>
+
+              </div>
             </div>
           ))}
+        </div>
 
+        <div className="services-bottom">
+          <p>Ready to feel beautiful?</p>
+          <a href="#contact">Book Your Appointment ↗</a>
         </div>
 
       </div>
-
     </section>
   );
 }
